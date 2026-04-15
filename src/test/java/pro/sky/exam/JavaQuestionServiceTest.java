@@ -5,7 +5,6 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import pro.sky.exam.domain.Question;
 import pro.sky.exam.service.JavaQuestionService;
-
 import java.util.Collection;
 import java.util.HashSet;
 import java.util.NoSuchElementException;
