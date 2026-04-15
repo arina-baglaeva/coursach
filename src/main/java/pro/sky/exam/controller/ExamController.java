@@ -6,7 +6,6 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 import pro.sky.exam.domain.Question;
 import pro.sky.exam.service.ExaminerService;
-import pro.sky.exam.service.ExaminerServiceImpl;
 
 import java.util.Collection;
 
